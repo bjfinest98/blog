@@ -1,0 +1,11 @@
+.new-list{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 4rem;
+}
+.new-list img{
+    width: 100px;
+    height: 500px;
+    object-fit: cover;
+    object-position: top;
+}
